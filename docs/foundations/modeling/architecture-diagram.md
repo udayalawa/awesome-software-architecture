@@ -34,6 +34,7 @@
 - [mingrammer/diagrams](https://github.com/mingrammer/diagrams)
 - [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) - Generation of diagram and flowchart from text in a similar manner as markdown
 - [ArchScript](https://archscript.dev) - Architecture as code: a small DSL for elements, domains, deployments (cluster/server/container) and relations, with an auto-laid-out diagram, built-in architecture rules and exports to Mermaid, PlantUML and Markdown. Runs in the browser; also available for VS Code, Mac, iPad and iPhone.
+- [MerPlant](https://merplant.xyz) - Offline editor and renderer for MermaidJS, PlantUML and Graphviz DOT on iPhone, iPad and Apple silicon Mac; renders on-device and exports PNG, SVG and PDF.
 - [C4 DSL Extension](https://marketplace.visualstudio.com/items?itemName=systemticks.c4-dsl-extension)
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
 - [drawsql.app](https://drawsql.app/)
